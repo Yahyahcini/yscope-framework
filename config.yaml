@@ -1,0 +1,22 @@
+# Recon Framework Configuration
+
+# Modules to run (order matters)
+modules:
+  enabled:
+    - subdomain
+
+# Wordlist paths
+wordlists:
+  subdomain: ~/yscope-framework/wordlists/custom.txt
+
+# Subdomain module settings (ADD THIS)
+subdomain:
+  interactive: true          # Prompt for retries/installs
+  auto_yes: false            # Auto-approve all prompts
+  wordlist_path: null        # Auto-download if not provided
+
+# API Keys (optional)
+apis:
+  securitytrails: ""
+  virustotal: ""
+  shodan: ""
