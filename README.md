@@ -60,7 +60,7 @@
 ### Quick Install (Recommended)
 
 ```bash
-git clone https://github.com/yourusername/yscope-framework.git
+git clone https://github.com/Yahyahcini/yscope-framework.git
 cd yscope-framework
 ./install.sh
 
